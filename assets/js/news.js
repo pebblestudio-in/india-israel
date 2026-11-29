@@ -1,6 +1,6 @@
 /* Written automatically by .github/workflows/news.yml. Do not edit by hand. */
 window.NEWS_DATA = {
-  "generated": "2026-11-29 14:44 UTC",
+  "generated": "2026-11-29 23:29 UTC",
   "items": [],
   "feedsTried": [
     "Press Information Bureau",
