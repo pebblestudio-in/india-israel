@@ -1,7 +1,15 @@
 /* Written automatically by .github/workflows/news.yml. Do not edit by hand. */
 window.NEWS_DATA = {
-  "generated": "2026-12-10 12:00 UTC",
-  "items": [],
+  "generated": "2026-12-11 05:31 UTC",
+  "items": [
+    {
+      "title": "Modi congratulates Israel’s new Prime Minister Eisenkot, hails India’s ‘enduring friendship’",
+      "link": "https://www.thehindu.com/news/national/modi-congratulates-israels-new-prime-minister-eisenkot-hails-indias-enduring-friendship/article71801664.ece",
+      "date": "2026-12-11",
+      "source": "The Hindu, International",
+      "tier": "press"
+    }
+  ],
   "feedsTried": [
     "Press Information Bureau",
     "The Hindu, International",
