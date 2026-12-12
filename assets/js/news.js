@@ -1,6 +1,6 @@
 /* Written automatically by .github/workflows/news.yml. Do not edit by hand. */
 window.NEWS_DATA = {
-  "generated": "2026-12-11 22:38 UTC",
+  "generated": "2026-12-12 12:56 UTC",
   "items": [
     {
       "title": "From Trump to Modi: How world leaders reacted to Gadi Eisenkot becoming new Israeli PM",
