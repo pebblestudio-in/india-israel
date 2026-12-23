@@ -1,6 +1,6 @@
 /* Written automatically by .github/workflows/news.yml. Do not edit by hand. */
 window.NEWS_DATA = {
-  "generated": "2026-12-23 12:52 UTC",
+  "generated": "2026-12-23 22:24 UTC",
   "items": [
     {
       "title": "Modi speaks to new Israel PM, commits to strengthening bilateral ties",
